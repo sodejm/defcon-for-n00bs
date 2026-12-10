@@ -1,0 +1,27 @@
+{
+  "$schema": "https://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "data",
+      "bom-ref": "repository:sodejm/defcon-for-n00bs",
+      "name": "DEF CON for N00bs repository",
+      "description": "Conference guide and images with no software runtime.",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/sodejm/defcon-for-n00bs"
+        }
+      ]
+    }
+  },
+  "components": [],
+  "dependencies": [
+    {
+      "ref": "repository:sodejm/defcon-for-n00bs",
+      "dependsOn": []
+    }
+  ]
+}
